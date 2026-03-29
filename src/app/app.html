@@ -1,0 +1,159 @@
+<header class="navbar glass sticky top-0 z-50">
+  <div class="container flex justify-between items-center py-4">
+    <div class="logo flex items-center gap-2">
+      <img src="assets/logo.png" alt="Synaptric Logo" class="h-10 w-10">
+      <span class="text-2xl font-bold font-heading text-gradient">Synaptric</span>
+    </div>
+    <nav class="hidden md:block">
+      <ul class="flex gap-8 list-none">
+        <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </nav>
+    <a href="#contact" class="btn-primary">Hire Us</a>
+  </div>
+</header>
+
+<main>
+  <!-- Hero Section -->
+  <section class="hero text-center pt-24 pb-32">
+    <div class="container">
+      <h1 class="text-6xl md:text-8xl font-black mb-6 animate">
+        Bridging <span class="text-gradient">AI</span> and <br>Digital Experience.
+      </h1>
+      <p class="text-xl md:text-2xl text-muted max-w-2xl mx-auto mb-12 delay-200 animate">
+        We craft premium mobile applications, innovative AI solutions, and hyper-scalable analytics dashboards for the next generation of tech.
+      </p>
+      <div class="flex flex-wrap justify-center gap-4 animate delay-400">
+        <a href="#portfolio" class="btn-primary px-12 py-5 text-lg">View Our Work</a>
+        <a href="#services" class="glass border px-12 py-5 text-lg rounded-full no-underline text-white hover:bg-white hover:text-black transition-colors">What we do</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio Section -->
+  <section id="portfolio" class="portfolio-section bg-darker">
+    <div class="container text-center mb-20">
+      <h2 class="text-5xl font-bold mb-4">Our <span class="text-gradient">Portfolio</span></h2>
+      <p class="text-muted text-xl max-w-xl mx-auto">Selected projects highlighting our expertise across diverse domains.</p>
+    </div>
+
+    <div class="container grid md:grid-cols-3 gap-8">
+      <!-- Mobile Apps -->
+      <div class="portfolio-card glass card">
+        <div class="rounded-xl overflow-hidden mb-6 h-64 bg-slate-900 border border-white/5">
+          <img src="assets/mobile.png" alt="Mobile App Portfolio" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+        </div>
+        <h3 class="text-2xl font-bold mb-2">Mobile Innovation</h3>
+        <p class="text-muted mb-6">Premium iOS & Android platforms built with Flutter and Native technologies. Specializing in high-performance fintech and consumer apps.</p>
+        <div class="flex flex-wrap gap-2">
+          <span class="tag">Flutter</span>
+          <span class="tag">Swift</span>
+          <span class="tag">Kotlin</span>
+        </div>
+      </div>
+
+      <!-- AI Engineering -->
+      <div class="portfolio-card glass card">
+        <div class="rounded-xl overflow-hidden mb-6 h-64 bg-slate-900 border border-white/5">
+          <img src="assets/ai.png" alt="AI Portfolio" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+        </div>
+        <h3 class="text-2xl font-bold mb-2">AI Engineering</h3>
+        <p class="text-muted mb-6">Custom LLM integrations, predictive analytics models, and automated data pipelines designed to empower business intelligence.</p>
+        <div class="flex flex-wrap gap-2">
+          <span class="tag">PyTorch</span>
+          <span class="tag">TensorFlow</span>
+          <span class="tag">LLMs</span>
+        </div>
+      </div>
+
+      <!-- Dashboard Analytics -->
+      <div class="portfolio-card glass card">
+        <div class="rounded-xl overflow-hidden mb-6 h-64 bg-slate-900 border border-white/5">
+          <img src="assets/dashboard.png" alt="Dashboard Portfolio" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+        </div>
+        <h3 class="text-2xl font-bold mb-2">Enterprise Dashboards</h3>
+        <p class="text-muted mb-6">Real-time data visualization platforms. Scalable architectures that transform complex datasets into actionable insights.</p>
+        <div class="flex flex-wrap gap-2">
+          <span class="tag">Angular</span>
+          <span class="tag">D3.js</span>
+          <span class="tag">Real-time</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Service/Tech Section -->
+  <section id="services" class="services py-32 container">
+    <div class="grid md:grid-cols-2 gap-20 items-center">
+      <div>
+        <h2 class="text-5xl font-bold mb-8 leading-tight">Ready to <span class="text-gradient">Revolutionize</span> Your Product?</h2>
+        <p class="text-xl text-muted mb-10">We believe in the fusion of elite engineering and artistic design. Our teams work at the intersection of possibility and reality.</p>
+        <ul class="list-none space-y-6">
+          <li class="flex items-start gap-4">
+            <div class="w-12 h-12 bg-secondary/20 flex items-center justify-center rounded-xl border border-secondary/30 text-secondary shrink-0">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" /></svg>
+            </div>
+            <div>
+              <h4 class="text-xl font-bold mb-1">Ultra Performance</h4>
+              <p class="text-muted">Optimized codebases that scale seamlessly with your user base.</p>
+            </div>
+          </li>
+          <li class="flex items-start gap-4">
+            <div class="w-12 h-12 bg-primary/20 flex items-center justify-center rounded-xl border border-primary/30 text-cyan-400 shrink-0">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04M12 21.355r1.447-.724A11.954 11.954 0 0112 2.944a11.954 11.954 0 01-1.447.724L12 21.355z" /></svg>
+            </div>
+            <div>
+              <h4 class="text-xl font-bold mb-1">Secure by Design</h4>
+              <p class="text-muted">Enterprise-grade security built into every layer of our applications.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+      <div class="glass p-8 relative rounded-2xl overflow-hidden group">
+        <div class="absolute inset-0 bg-gradient-to-br from-secondary/10 to-transparent"></div>
+        <div class="relative z-10">
+          <div class="flex justify-between items-center mb-8">
+             <span class="text-xs uppercase tracking-widest text-muted">Dev Environment Status</span>
+             <span class="p-1 px-3 bg-green-500/20 text-green-400 rounded-full text-xs">ONLINE</span>
+          </div>
+          <div class="space-y-4 font-mono text-sm">
+            <div class="flex gap-4"><span class="text-secondary">$</span> <span>Initializing neural_link_v2...</span></div>
+            <div class="flex gap-4"><span class="text-secondary">$</span> <span>Connecting to mainnet... success</span></div>
+            <div class="flex gap-4"><span class="text-secondary">$</span> <span class="text-cyan-400">Deploying dashboard analytics...</span></div>
+            <div class="flex gap-4"><span class="text-secondary">$</span> <span>Syncing mobile_client_v1.0.4...</span></div>
+            <div class="flex gap-4 animate-pulse"><span class="text-secondary">_</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact/Footer -->
+  <section id="contact" class="bg-gray-900/40 py-24 mb-0">
+    <div class="container text-center max-w-2xl">
+        <h2 class="text-4xl font-bold mb-6">Let's build the <span class="text-gradient">future</span> together.</h2>
+        <p class="text-muted mb-10 text-lg">Contact our team to discuss your next project or technical challenge.</p>
+        <div class="glass p-1 rounded-full flex mx-auto max-w-md border-white/10 group focus-within:border-primary/50 transition-colors">
+            <input type="email" placeholder="Enter your email" class="bg-transparent border-none outline-none py-4 px-8 flex-grow text-white placeholder-muted">
+            <button class="btn-primary rounded-full px-8 m-1">Submit</button>
+        </div>
+    </div>
+  </section>
+</main>
+
+<footer class="py-12 glass border-t-0 rounded-none border-white/5">
+    <div class="container flex flex-col md:flex-row justify-between items-center gap-8">
+        <div class="logo flex items-center gap-2">
+            <img src="assets/logo.png" alt="Synaptric Logo" class="h-8 w-8">
+            <span class="text-xl font-bold font-heading text-gradient">Synaptric</span>
+        </div>
+        <div class="text-muted text-sm">&copy; 2026 Synaptric Tech. All rights reserved.</div>
+        <div class="flex gap-6">
+            <a href="#" class="text-muted hover:text-white transition-colors">Twitter</a>
+            <a href="#" class="text-muted hover:text-white transition-colors">LinkedIn</a>
+            <a href="#" class="text-muted hover:text-white transition-colors">GitHub</a>
+        </div>
+    </div>
+</footer>
